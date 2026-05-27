@@ -1,0 +1,6 @@
+{
+  "name": "Vacation Rental Pricing Analyst",
+  "description": "An interactive analyzer that determines the optimal nightly rental rates for short term vacation properties based on market intelligence, seasons, and occupancy thresholds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
